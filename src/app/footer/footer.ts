@@ -8,5 +8,5 @@ import { Component } from '@angular/core';
   styleUrl: './footer.css',
 })
 export class Footer {
-  texto = 'Taskflow - Desarrollo de aplicaciones web avanzado - 2026';
+  texto = 'Taskflow - DESARROLLO DE APLICACIONES WEB AVANZADO - 2026';
 }
